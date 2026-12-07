@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.env.local
+storage/audio/*
+storage/covers/*
+!storage/audio/.gitkeep
+!storage/covers/.gitkeep
+*.zip
+
+tsconfig.tsbuildinfo
+storage/uploads
